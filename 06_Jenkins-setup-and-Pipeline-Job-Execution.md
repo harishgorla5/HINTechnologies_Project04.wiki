@@ -24,4 +24,6 @@ Below is the secret
 <pre>ZqaoNWDTchKvSmiE3eMexE3h</pre>
 ![image](https://github.com/user-attachments/assets/25ddf16e-90e7-41e1-9fdf-03f4237d123c)
 
+## Declarative Pipeline
+
 
