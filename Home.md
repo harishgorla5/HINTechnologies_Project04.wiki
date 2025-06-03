@@ -6,3 +6,6 @@ This project demonstrates a complete DevOps pipeline that automates the process 
 The pipeline is triggered when developers push code to a Git repository. Jenkins automatically pulls the code, builds a Docker image using a base image, and pushes it to Docker Hub. Once the image is available, Jenkins deploys the application to Amazon EKS. After deployment, a Slack notification is sent to the team to confirm the status of the build and deployment process.
 
 
+![Project04](https://github.com/user-attachments/assets/d2fb910d-e507-443a-a321-b3d9060338da)
+
+
