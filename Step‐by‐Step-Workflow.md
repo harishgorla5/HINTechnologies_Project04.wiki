@@ -1,4 +1,4 @@
-== 🧭 Step-by-Step Workflow ==
+🧭 Step-by-Step Workflow 
 
 ✅ Step 1: CI/CD Setup in Jenkins
 * '''Action:''' DevOps Admin configures Jenkins.
