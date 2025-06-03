@@ -60,4 +60,37 @@ If configured correctly, it will return your AWS account and user details.
 
 
 ## eksctl Configuration Steps
+
+###  Step 1: First install eksctl on windows , download from the below and extract into **c:/eksctl**  drive
+<pre>
+Download link : https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_windows_amd64.zip
+</pre>
+
+![image](https://github.com/user-attachments/assets/92f332ad-bb81-47dc-8b57-b7bbdcab003e)
+
+
+###  Step 2: Add the same to the system environment variables 
+
+![image](https://github.com/user-attachments/assets/d9d50705-6e9a-43ba-89be-92fe1fa00faa)
+
+
+###  Step 3:Now check the eksctl version , in command prompt or in vscode
+
+
+
+
 ## kubectl Configuration Steps
+
+1. Follow the document
+<pre>
+ https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
+</pre>
+2. I used the direct file 
+<pre>
+curl.exe -LO "https://dl.k8s.io/release/v1.32.0/bin/windows/amd64/kubectl.exe"
+</pre>
+3. Check the version
+<pre>
+kubectl version --client
+</pre>
+![image](https://github.com/user-attachments/assets/eb20a634-b9e4-456d-be20-4a2b26fb5d64)
