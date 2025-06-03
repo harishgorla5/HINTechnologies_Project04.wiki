@@ -1,5 +1,0 @@
-[[Home]]
-[[Getting Started]]
-[[CI/CD Pipeline]]
-[[Monitoring]]
-[[Your New Page Name]]
