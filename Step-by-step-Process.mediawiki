@@ -1,0 +1,9 @@
+== High-Level Components ==
+
+# '''Developer''' – Writes and pushes code to Git.
+# '''DevOps Admin''' – Sets up CI/CD pipeline and manages infrastructure.
+# '''Git Repo''' – Stores application source code.
+# '''Jenkins (CI/CD)''' – Automates the build, image creation, and deployment.
+# '''Docker''' – Builds container images.
+# '''Amazon EKS (Kubernetes)''' – Hosts the deployed application.
+# '''Slack''' – Sends deployment status notifications.
