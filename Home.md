@@ -1,5 +1,6 @@
 Project 04 – CI/CD Pipeline with Jenkins, Docker, Git, and Amazon EKS
 
+
 Description:
 This project demonstrates a complete DevOps pipeline that automates the process of building, containerizing, and deploying an application to a Kubernetes cluster hosted on Amazon EKS. It uses Jenkins for continuous integration and delivery (CI/CD), Docker for containerization, Git for source control, and Slack for deployment notifications.
 
