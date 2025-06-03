@@ -1,5 +1,3 @@
-
-
 # '''Developer''' – Writes and pushes code to Git.
 # '''DevOps Admin''' – Sets up CI/CD pipeline and manages infrastructure.
 # '''Git Repo''' – Stores application source code.
