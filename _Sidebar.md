@@ -2,6 +2,6 @@
 
 [[High-Level Components]]
 
-[[Step-by-step workflow]]
+[[Step-by-Step Workflow]]
 
 [[Process]]
