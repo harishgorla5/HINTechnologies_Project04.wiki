@@ -1,4 +1,4 @@
-[[Home]]
-[[High-Level Components]]
-[[Step-by-Step Workflow]]
+[[Home]]  
+[[High-Level Components]]  
+[[Step-by-Step Workflow]]  
 [[Process]]
