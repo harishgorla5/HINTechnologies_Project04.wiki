@@ -25,9 +25,19 @@
 
 3. Add credentials : 
 Below is the secret 
-<pre>ZqaoNWDTchKvSmiE3eMexE3h</pre>
+<pre>1DEqrmnSgJmtk8DLy6ZQ8PQh</pre>
 ![image](https://github.com/user-attachments/assets/25ddf16e-90e7-41e1-9fdf-03f4237d123c)
 
 ## Declarative Pipeline
+
+1. Add docker secret to jenkins 
+
+![image](https://github.com/user-attachments/assets/cfd83f9d-db39-431a-88a1-ad0224e30758)
+
+2. Login to docker hub go to account settings and personal access tokens 
+
+![image](https://github.com/user-attachments/assets/f45b732b-b17a-491a-b9a8-f480b8e9d20e)
+
+
 
 
