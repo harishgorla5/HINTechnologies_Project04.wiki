@@ -59,7 +59,7 @@ Run the following command to verify the configuration:
 aws sts get-caller-identity
 </pre>
 
-If configured correctly, it will return your AWS account and user details.
+* If configured correctly, it will return your AWS account and user details.
 
 
 ## eksctl Configuration Steps
