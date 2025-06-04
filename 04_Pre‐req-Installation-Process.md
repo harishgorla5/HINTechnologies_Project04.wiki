@@ -48,6 +48,9 @@ You will be prompted to enter:
 3. '''Default region name''' (e.g., `us-east-1`)
 4. '''Default output format''' (e.g., `json`, `text`, or `table`)
 
+![image](https://github.com/user-attachments/assets/aee0a71e-e8eb-46eb-bc37-cb83be95041a)
+
+
 ### Step 5: Verify Configuration
 
 Run the following command to verify the configuration:
