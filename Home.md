@@ -1,4 +1,8 @@
 Welcome to the Project04 wiki!
 
-01-Introduction
-[02_High‐Level Components](https://github.com/harishgorla5/Project04/wiki/02_High%E2%80%90Level-Components)
+1. Introduction
+2. High‐Level Components
+3. Step‐by‐Step Workflow
+4. Pre‐req Installation Process
+5. EKS Setup
+6. Jenkins setup and Pipeline Job Execution
