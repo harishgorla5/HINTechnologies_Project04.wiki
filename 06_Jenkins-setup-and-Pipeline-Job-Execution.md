@@ -5,7 +5,7 @@
 3. Give the permissions 
 <pre>chmod 777 jenkins-install.sh</pre>
 4. Execute script
-<pre>wget jenkins-install.sh</pre>
+<pre>sh jenkins-install.sh</pre>
 5. Login to the jenkins console 
 <pre>http://hostname:8080</pre>
 
