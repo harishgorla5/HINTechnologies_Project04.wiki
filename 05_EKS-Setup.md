@@ -57,6 +57,6 @@ kubectl get nodes
 ## Deleting the Cluster
 * To delete the cluster and all associated resources, use:
 <pre>
-eksctl delete cluster --name [batch070-eks](https://ap-south-1.console.aws.amazon.com/eks/home?region=ap-south-1#/clusters/batch070-eks) --region ap-south-1
+eksctl delete cluster --name batch070-eks --region ap-south-1
 </pre>
 
