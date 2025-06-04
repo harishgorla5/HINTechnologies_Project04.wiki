@@ -55,13 +55,13 @@
 
 ## Declarative Pipeline
 
-1.Download or Copy the Pipeline File
+1. Download or Copy the Pipeline File
    * Use the following URL to access the Jenkins declarative pipeline file:
    <pre>https://raw.githubusercontent.com/harishgorla5/Project04/refs/heads/project4/git-declarative-pipeline</pre>
 2. Install the Stage View Plugin
-  * Install the Stage View plugin in Jenkins to visualize and validate pipeline stages.
+   * Install the Stage View plugin in Jenkins to visualize and validate pipeline stages.
 3. Build the Pipeline
-   * Once configured, trigger the build and observe the pipeline execution stages.
+    * Once configured, trigger the build and observe the pipeline execution stages.
    ![image](https://github.com/user-attachments/assets/0523074a-ba2e-4a50-93e7-1530042c60f3)
 
 ## Application Validation
