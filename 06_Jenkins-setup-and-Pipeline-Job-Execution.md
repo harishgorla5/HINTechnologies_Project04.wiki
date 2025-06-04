@@ -19,6 +19,7 @@
 ![image](https://github.com/user-attachments/assets/e3c05c6a-4fdb-4eaf-966c-d62ea42a291d)
 
 2. Do slack setup 
+<pre>**Workspace Name** : hintechnologiesco</pre>
 
 ![image](https://github.com/user-attachments/assets/4a31ed35-a20b-4e9e-897c-9fadbca24b0a)
 
