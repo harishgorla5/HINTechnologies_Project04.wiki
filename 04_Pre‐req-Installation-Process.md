@@ -79,6 +79,9 @@ Download link : https://github.com/eksctl-io/eksctl/releases/latest/download/eks
 
 ###  Step 3:Now check the eksctl version , in command prompt or in vscode
 
+<pre>eksctl version -client </pre>
+
+![image](https://github.com/user-attachments/assets/8ee58e98-0f37-4e97-bdf5-22cb34efe168)
 
 
 
@@ -96,4 +99,5 @@ curl.exe -LO "https://dl.k8s.io/release/v1.32.0/bin/windows/amd64/kubectl.exe"
 <pre>
 kubectl version --client
 </pre>
-![image](https://github.com/user-attachments/assets/eb20a634-b9e4-456d-be20-4a2b26fb5d64)
+![image](https://github.com/user-attachments/assets/4ab151c1-ff79-4737-8f19-8a712155b7d7)
+
