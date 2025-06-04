@@ -24,7 +24,7 @@ Before you begin, ensure the following tools are installed and properly configur
 
 You can download and install the AWS CLI in one of the following ways:
 
-* Download the installer from the [https://aws.amazon.com/cli/ official AWS CLI page].
+* Download the installer from the <pre>https://aws.amazon.com/cli/ official AWS CLI page</pre>.
 * For Windows users:
   1. Choose the MSI installer (64-bit or 32-bit depending on your OS).
   2. Run the installer and follow the on-screen instructions.
