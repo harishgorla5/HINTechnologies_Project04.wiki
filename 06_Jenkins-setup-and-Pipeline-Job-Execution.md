@@ -12,6 +12,9 @@
 ## Jenkins Slack Setup Integration
 
 1. Login to jenkins and follow the below steps 
+2. Install slack plugin 
+![image](https://github.com/user-attachments/assets/0fe50c88-79de-4703-8f5f-c87fe44832eb)
+
 
 ![image](https://github.com/user-attachments/assets/e3c05c6a-4fdb-4eaf-966c-d62ea42a291d)
 
