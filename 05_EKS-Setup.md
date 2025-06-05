@@ -47,7 +47,11 @@ eksctl scale nodegroup --cluster=batch070-eks --name=batch070 --nodes=3 --region
 
 * Once the cluster is created, validate the nodes using:
 
+* Download kube-config from eks cluster to your machine 
 <pre>
+aws eks --region ap-south-1 update-kubeconfig --name batch072-eks 
+
+
 kubectl get nodes
 </pre>
 
