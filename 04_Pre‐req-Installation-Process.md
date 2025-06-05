@@ -77,23 +77,21 @@ You will be prompted to enter:
 
 ###  Step 1: First install eksctl on windows , download from the below and extract into **c:/eksctl**  drive
      
-     <pre>
-     Download link : https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_windows_amd64.zip
-     </pre>
+     <pre>Download link : https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_windows_amd64.zip</pre>
 
-     ![image](https://github.com/user-attachments/assets/92f332ad-bb81-47dc-8b57-b7bbdcab003e)
+![image](https://github.com/user-attachments/assets/92f332ad-bb81-47dc-8b57-b7bbdcab003e)
+
 
 ###  Step 2: Add the same to the system environment variables 
     
-      ![image](https://github.com/user-attachments/assets/d9d50705-6e9a-43ba-89be-92fe1fa00faa)
+![image](https://github.com/user-attachments/assets/d9d50705-6e9a-43ba-89be-92fe1fa00faa)
+
 
 ###  Step 3:Now check the eksctl version , in command prompt or in vscode
      
-     <pre>
-     eksctl version -client
-     </pre>
+<pre>eksctl version -client</pre>
     
-     ![image](https://github.com/user-attachments/assets/8ee58e98-0f37-4e97-bdf5-22cb34efe168)
+![image](https://github.com/user-attachments/assets/8ee58e98-0f37-4e97-bdf5-22cb34efe168)
 
 
 
