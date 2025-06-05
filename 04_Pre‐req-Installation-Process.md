@@ -76,8 +76,8 @@ You will be prompted to enter:
 ## eksctl Configuration Steps
 
 ###  Step 1: First install eksctl on windows , download from the below and extract into **c:/eksctl**  drive
-     
-     <pre>Download link : https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_windows_amd64.zip</pre>
+    
+     https://github.com/eksctl-io/eksctl/releases/latest/download/eksctl_windows_amd64.zip
 
 ![image](https://github.com/user-attachments/assets/92f332ad-bb81-47dc-8b57-b7bbdcab003e)
 
