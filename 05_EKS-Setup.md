@@ -2,9 +2,9 @@
 
 * Open the Command Prompt or VS Code terminal, and execute the following command:
 
-<pre>
+```bash
 eksctl create cluster --name batch070-eks --region ap-south-1 --nodegroup-name batch070 --node-type t3.small --managed --nodes 2
-</pre>
+```
 
 * You can observe the cluster creation progress in the AWS Console → EKS section.
 
@@ -39,28 +39,26 @@ Below is a breakdown of the command and its options:
 
 To scale the node group to 3 nodes after creation, run the following command:
 
-<pre>
+```bash
 eksctl scale nodegroup --cluster=batch070-eks --name=batch070 --nodes=3 --region=ap-south-1
-</pre>
+```
 
 ## Validate the EKS Setup 
 
 * Once the cluster is created, validate the nodes using:
 
 * Download kube-config from eks cluster to your machine 
-<pre>
+```bash
 aws eks --region ap-south-1 update-kubeconfig --name batch072-eks 
-
-
 kubectl get nodes
-</pre>
+```
 
 ![image](https://github.com/user-attachments/assets/d06755e2-893f-4d30-b491-793efa06a97c)
 
 
 ## Deleting the Cluster
 * To delete the cluster and all associated resources, use:
-<pre>
+```bash
 eksctl delete cluster --name batch070-eks --region ap-south-1
-</pre>
+```
 
